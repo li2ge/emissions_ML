@@ -1,0 +1,4 @@
+Cities with complete triplets (self/pred/ODIAC): 52
+Mean |Self - Pred| :  1.271 Mton CO₂
+Mean |Self - ODIAC|:  1.127 Mton CO₂
+Share closer to Pred: 48.1%
